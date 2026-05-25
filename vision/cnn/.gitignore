@@ -1,0 +1,16 @@
+#venv 
+vision_env/
+
+#download datasets
+data/
+
+#python cache file
+__pycache__/
+*.pyc
+
+# trained model file
+*.pth 
+
+#OS files
+.DS_Store
+Thumbs.db
